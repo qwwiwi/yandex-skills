@@ -51,7 +51,7 @@ LICENSE                          MIT
 ## Быстрый старт
 
 ```bash
-git clone <URL-репозитория> yandex-skills
+git clone https://github.com/qwwiwi/yandex-skills
 cd yandex-skills
 
 # 1. Скопируйте шаблон настроек и впишите свои значения (файл .env в git не попадает)
